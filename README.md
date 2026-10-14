@@ -3,7 +3,7 @@
 🚀 TypeScript end-to-end — one language from the database to the mobile app, so I ship faster and break less.<br><br>
 🔧 Currently building:<br>
 
-**[Charchy](https://charchy.krd)** — an AI-powered customer engagement platform that lets businesses handle all their customer conversations in one place, with AI doing the repetitive work. Built in public.<br>
+**[Charchy](https://charchy.krd/go/parwar/gh)** — an AI-powered customer engagement platform that lets businesses handle all their customer conversations in one place, with AI doing the repetitive work. Built in public.<br>
 
 **[Kokar](https://kokar.krd)** — a home for agencies and companies to operate better: one unified workspace for AI, collaboration, management and reporting, built for teams whose time is valuable. I lead engineering there as CTO.<br><br>
 

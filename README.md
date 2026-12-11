@@ -74,11 +74,6 @@
   </picture>
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ParwarYasinQadr&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub trophies" />
-</p>
 
 <br />
 

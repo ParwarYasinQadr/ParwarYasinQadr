@@ -1,30 +1,89 @@
-⚡ Software Engineer | Founder of Charchy<br><br> Writing code is cheap. Designing systems that last is the real work.<br> I build AI products that solve real problems for real businesses, from Kurdistan to wherever the problem is.<br><br>
+<p align="center">
+  <img src="./assets/header.svg" alt="Parwar — Software Engineer · Founder of Charchy" width="100%" />
+</p>
 
-🚀 TypeScript end-to-end — one language from the database to the mobile app, so I ship faster and break less.<br><br>
-🔧 Currently building:<br>
+<p align="center">
+  <a href="https://charchy.krd/go/parwar/gh"><img src="https://img.shields.io/badge/Charchy-Founder-3fb950?style=for-the-badge&labelColor=161b22" alt="Founder of Charchy" /></a>
+  <a href="https://kokar.krd"><img src="https://img.shields.io/badge/Kokar-CTO-3fb950?style=for-the-badge&labelColor=161b22" alt="CTO at Kokar" /></a>
+  <a href="https://www.instagram.com/parwaryassin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/parwar-yassin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-**[Charchy](https://charchy.krd/go/parwar/gh)** — an AI-powered customer engagement platform that lets businesses handle all their customer conversations in one place, with AI doing the repetitive work. Built in public.<br>
+<p align="center">
+  ⚡ <b>Software Engineer | Founder of Charchy</b><br />
+  Writing code is cheap. Designing systems that last is the real work.<br />
+  I build AI products that solve real problems for real businesses, from Kurdistan to wherever the problem is.
+</p>
 
-**[Kokar](https://kokar.krd)** — a home for agencies and companies to operate better: one unified workspace for AI, collaboration, management and reporting, built for teams whose time is valuable. I lead engineering there as CTO.<br><br>
+<p align="center">
+  🚀 <b>TypeScript end-to-end</b> — one language from the database to the mobile app, so I ship faster and break less.
+</p>
 
-🎓 4th-year Software Engineering student **[Qaiwan International University](https://www.uniq.edu.iq/)** (**[UTM](https://www.utm.my/)** Franchise), Sulaymaniyah, Kurdistan, Iraq<br> 🎥 Sharing the journey in Kurdish as <b>The Technical Founder</b> on Instagram & TikTok<br><br>
+<br />
 
-🤝 Open to: technical partnerships, AI-for-industry collaborations, and ambitious ideas engineered to ship.<br><br>
+## 🔧 Currently building
 
-📬 Got a complex challenge? Let’s architect the solution.
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/parwaryassin) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parwar-yassin) 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://charchy.krd/go/parwar/gh"><img src="./assets/charchy.png" width="64" height="64" align="left" alt="Charchy logo" /></a>
+      <h3><a href="https://charchy.krd/go/parwar/gh">Charchy</a></h3>
+      <p>The next era of customer support and sales: every conversation from your website, social media and email in one place, with AI doing the repetitive work. Built in public.</p>
+      <a href="https://charchy.krd/go/parwar/gh"><img src="https://img.shields.io/badge/charchy.krd-%E2%86%92-3fb950?style=flat-square&labelColor=161b22" alt="charchy.krd" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kokar.krd"><img src="./assets/kokar.png" width="64" height="64" align="left" alt="Kokar logo" /></a>
+      <h3><a href="https://kokar.krd">Kokar</a></h3>
+      <p>A home for agencies and companies to operate better: one unified workspace for AI, collaboration, management and reporting, built for teams whose time is valuable. I lead engineering there as CTO.</p>
+      <a href="https://kokar.krd"><img src="https://img.shields.io/badge/kokar.krd-%E2%86%92-3fb950?style=flat-square&labelColor=161b22" alt="kokar.krd" /></a>
+    </td>
+  </tr>
+</table>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=plastic&logo=pnpm&logoColor=f69220) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
+## 👋 About
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ParwarYasinQadr&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ParwarYasinQadr&theme=github_dark_dimmed&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ParwarYasinQadr&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+|    |    |
+| -- | -- |
+| 🎓 | 4th-year Software Engineering student **[Qaiwan International University](https://www.uniq.edu.iq/)** (**[UTM](https://www.utm.my/)** Franchise), Sulaymaniyah, Kurdistan, Iraq |
+| 🎥 | Sharing the journey in Kurdish as **The Technical Founder** on Instagram & TikTok |
+| 🤝 | Open to: technical partnerships, AI-for-industry collaborations, and ambitious ideas engineered to ship. |
+| 📬 | Got a complex challenge? Let’s architect the solution. |
+
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="./assets/stack.svg" alt="Tech stack — Clients: Next.js, React, Expo, React Native, Tailwind CSS, shadcn/ui, Motion, GSAP, WebGL, MDX, JavaScript. Edge: Vercel, Cloudflare, Workers, R2, WebRTC, AWS, Hostinger, Bunny.net. Backend: Convex, Better Auth, TypeScript, Zod, Node.js, PostgreSQL, Prisma, JWT. AI: AI SDK, AI Gateway, Gemini, OpenRouter, vector search. Ship: Turborepo, GitHub Actions, Vitest, PostHog, ESLint, Prettier, npm, Coolify." width="100%" />
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=ParwarYasinQadr&theme=github_dark_dimmed&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+    <img height="170" src="https://github-readme-stats.shion.dev/api?username=ParwarYasinQadr&theme=default&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=ParwarYasinQadr&theme=github_dark_dimmed&hide_border=true&layout=compact" />
+    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ParwarYasinQadr&theme=default&hide_border=true&layout=compact" alt="Top languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ParwarYasinQadr&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com/?user=ParwarYasinQadr&theme=default&hide_border=true" alt="GitHub streak" />
+  </picture>
+</p>
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ParwarYasinQadr&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️
-If we want users to like our software, we should design it to behave like a likable person.
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ParwarYasinQadr&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub trophies" />
+</p>
+
+<br />
+
+<p align="center">
+  <sub>✍️</sub><br />
+  <i>“If we want users to like our software, we should design it to behave like a likable person.”</i>
+</p>

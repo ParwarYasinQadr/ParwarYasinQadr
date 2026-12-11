@@ -11,7 +11,6 @@
 
 <p align="center">
   ⚡ <b>Software Engineer | Founder of Charchy</b><br />
-  Writing code is cheap. Designing systems that last is the real work.<br />
   I build AI products that solve real problems for real businesses, from Kurdistan to wherever the problem is.
 </p>
 
